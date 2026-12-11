@@ -12,7 +12,7 @@ are synthetic; the evaluation, retrieval, and automation code is real.
 
 - **Versioned prompt contracts.** Each prompt is a TOML file with a system prompt, a
   template, declared variables, an output JSON Schema, model settings, and a changelog.
-  `intent-router` keeps v1 next to v2 so a change can be audited.
+  `intent-router` keeps v1, v2, and v3 so a change can be audited.
 - **Deterministic checks.** A 33-case evaluation suite validates schema, intent, required
   facts, citation ids, forbidden text, and money fields. Reports include pass rate, schema
   rate, p50/p95 latency, tokens, and estimated cost.
@@ -105,6 +105,11 @@ Current suite: 22 routing cases, 3 daily-report cases, 8 SOP cases. Checks inclu
 CI runs `pytest` (32 tests), the fixture evaluation gate, and JSON validation of both
 workflows.
 
+A recorded failure is kept in
+`evals/results/intent-router-v2-ollama-qwen2.5-0.5b.json`: 21 of 22 v2 router outputs copied
+the literal pipe-separated enum string from the prompt example. v3 removes that example.
+The file is a regression record, not a model quality claim.
+
 ## Prompt contract
 
 `prompts/daily-report/1.toml`:
@@ -137,8 +142,8 @@ and credential. `docker compose up` starts both services; the n8n URL is
 `http://localhost:5678`. Set `PROMPTLINE_PROVIDER=ollama` (default is `fixture`) to use a
 real model.
 
-The workflow JSON is validated by `n8n import:workflow` in the local test described below.
-It has not been operated against a production Google Workspace tenant.
+The workflow JSON is authored against n8n's node schema. It has not been imported into a live
+n8n instance or run against a production Google Workspace tenant.
 
 ## Layout
 

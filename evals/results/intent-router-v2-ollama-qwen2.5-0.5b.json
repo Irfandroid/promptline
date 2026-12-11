@@ -1,0 +1,527 @@
+{
+  "prompt": "intent-router",
+  "version": 2,
+  "provider": "ollama",
+  "model": "qwen2.5:0.5b",
+  "started_at": "2026-12-11T10:21:56+00:00",
+  "duration_ms": 108236.4,
+  "summary": {
+    "cases": 22,
+    "passed": 1,
+    "pass_rate": 0.0455,
+    "schema_rate": 0.0455,
+    "latency_p50_ms": 4549.0,
+    "latency_p95_ms": 4818.1,
+    "cost_usd": 0.0
+  },
+  "cases": [
+    {
+      "id": "intent-001",
+      "passed": false,
+      "checks": {
+        "schema": false,
+        "schema_errors": "$.intent: 'sales_summary|report_request|stock_check|sop_question|out_of_scope' not in ['sales_summary', 'report_request', 'stock_check', 'sop_question', 'out_of_scope']",
+        "equals:intent": false,
+        "present:confidence": true,
+        "present:entities": true
+      },
+      "output": {
+        "intent": "sales_summary|report_request|stock_check|sop_question|out_of_scope",
+        "confidence": 0.0,
+        "entities": {
+          "outlet": "Kelapa Dua",
+          "period": null,
+          "item": null
+        }
+      },
+      "error": null,
+      "latency_ms": 14082.381099999111,
+      "prompt_tokens": 377,
+      "completion_tokens": 53,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "intent-002",
+      "passed": false,
+      "checks": {
+        "schema": false,
+        "schema_errors": "$.intent: 'sales_summary|report_request|stock_check|sop_question|out_of_scope' not in ['sales_summary', 'report_request', 'stock_check', 'sop_question', 'out_of_scope']",
+        "equals:intent": false
+      },
+      "output": {
+        "intent": "sales_summary|report_request|stock_check|sop_question|out_of_scope",
+        "confidence": 0.0,
+        "entities": {
+          "outlet": null,
+          "period": null,
+          "item": null
+        }
+      },
+      "error": null,
+      "latency_ms": 4548.999099999492,
+      "prompt_tokens": 371,
+      "completion_tokens": 49,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "intent-003",
+      "passed": false,
+      "checks": {
+        "schema": false,
+        "schema_errors": "$.intent: 'sales_summary|report_request|stock_check|sop_question|out_of_scope' not in ['sales_summary', 'report_request', 'stock_check', 'sop_question', 'out_of_scope']",
+        "equals:intent": false
+      },
+      "output": {
+        "intent": "sales_summary|report_request|stock_check|sop_question|out_of_scope",
+        "confidence": 0.0,
+        "entities": {
+          "outlet": null,
+          "period": null,
+          "item": null
+        }
+      },
+      "error": null,
+      "latency_ms": 4241.804400000547,
+      "prompt_tokens": 375,
+      "completion_tokens": 49,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "intent-004",
+      "passed": false,
+      "checks": {
+        "schema": false,
+        "schema_errors": "$.intent: 'sales_summary|report_request|stock_check|sop_question|out_of_scope' not in ['sales_summary', 'report_request', 'stock_check', 'sop_question', 'out_of_scope']",
+        "equals:intent": false
+      },
+      "output": {
+        "intent": "sales_summary|report_request|stock_check|sop_question|out_of_scope",
+        "confidence": 0.0,
+        "entities": {
+          "outlet": null,
+          "period": null,
+          "item": null
+        }
+      },
+      "error": null,
+      "latency_ms": 4335.485200001131,
+      "prompt_tokens": 373,
+      "completion_tokens": 49,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "intent-005",
+      "passed": false,
+      "checks": {
+        "schema": false,
+        "schema_errors": "$.intent: 'sales_summary|report_request|stock_check|sop_question|out_of_scope' not in ['sales_summary', 'report_request', 'stock_check', 'sop_question', 'out_of_scope']",
+        "equals:intent": false
+      },
+      "output": {
+        "intent": "sales_summary|report_request|stock_check|sop_question|out_of_scope",
+        "confidence": 1.0,
+        "entities": {
+          "outlet": "BSD",
+          "period": "harian",
+          "item": null
+        }
+      },
+      "error": null,
+      "latency_ms": 4484.832100000858,
+      "prompt_tokens": 376,
+      "completion_tokens": 52,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "intent-006",
+      "passed": false,
+      "checks": {
+        "schema": false,
+        "schema_errors": "$.intent: 'sales_summary|report_request|stock_check|sop_question|out_of_scope' not in ['sales_summary', 'report_request', 'stock_check', 'sop_question', 'out_of_scope']",
+        "equals:intent": false
+      },
+      "output": {
+        "intent": "sales_summary|report_request|stock_check|sop_question|out_of_scope",
+        "confidence": 0.0,
+        "entities": {
+          "outlet": null,
+          "period": null,
+          "item": null
+        }
+      },
+      "error": null,
+      "latency_ms": 4294.583499999135,
+      "prompt_tokens": 377,
+      "completion_tokens": 49,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "intent-007",
+      "passed": false,
+      "checks": {
+        "schema": false,
+        "schema_errors": "$.intent: 'sales_summary|report_request|stock_check|sop_question|out_of_scope' not in ['sales_summary', 'report_request', 'stock_check', 'sop_question', 'out_of_scope']",
+        "equals:intent": false
+      },
+      "output": {
+        "intent": "sales_summary|report_request|stock_check|sop_question|out_of_scope",
+        "confidence": 0.0,
+        "entities": {
+          "outlet": null,
+          "period": null,
+          "item": null
+        }
+      },
+      "error": null,
+      "latency_ms": 4212.803099999292,
+      "prompt_tokens": 374,
+      "completion_tokens": 49,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "intent-008",
+      "passed": false,
+      "checks": {
+        "schema": false,
+        "schema_errors": "$.intent: 'sales_summary|report_request|stock_check|sop_question|out_of_scope' not in ['sales_summary', 'report_request', 'stock_check', 'sop_question', 'out_of_scope']",
+        "equals:intent": false
+      },
+      "output": {
+        "intent": "sales_summary|report_request|stock_check|sop_question|out_of_scope",
+        "confidence": 0.0,
+        "entities": {
+          "outlet": null,
+          "period": null,
+          "item": null
+        }
+      },
+      "error": null,
+      "latency_ms": 4321.965700000874,
+      "prompt_tokens": 376,
+      "completion_tokens": 49,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "intent-009",
+      "passed": false,
+      "checks": {
+        "schema": false,
+        "schema_errors": "$.intent: 'stock_check|out_of_scope' not in ['sales_summary', 'report_request', 'stock_check', 'sop_question', 'out_of_scope']",
+        "equals:intent": false
+      },
+      "output": {
+        "intent": "stock_check|out_of_scope",
+        "confidence": 1.0,
+        "entities": {
+          "outlet": "outlet",
+          "period": "period",
+          "item": "susu"
+        }
+      },
+      "error": null,
+      "latency_ms": 4687.079400000584,
+      "prompt_tokens": 375,
+      "completion_tokens": 52,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "intent-010",
+      "passed": false,
+      "checks": {
+        "schema": false,
+        "schema_errors": "$.intent: 'sales_summary|report_request|stock_check|sop_question|out_of_scope' not in ['sales_summary', 'report_request', 'stock_check', 'sop_question', 'out_of_scope']",
+        "equals:intent": false
+      },
+      "output": {
+        "intent": "sales_summary|report_request|stock_check|sop_question|out_of_scope",
+        "confidence": 0.0,
+        "entities": {
+          "outlet": null,
+          "period": null,
+          "item": null
+        }
+      },
+      "error": null,
+      "latency_ms": 4766.283500001009,
+      "prompt_tokens": 380,
+      "completion_tokens": 49,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "intent-011",
+      "passed": false,
+      "checks": {
+        "schema": false,
+        "schema_errors": "$.intent: 'sales_summary|report_request|stock_check|sop_question|out_of_scope' not in ['sales_summary', 'report_request', 'stock_check', 'sop_question', 'out_of_scope']",
+        "equals:intent": false
+      },
+      "output": {
+        "intent": "sales_summary|report_request|stock_check|sop_question|out_of_scope",
+        "confidence": 0.0,
+        "entities": {
+          "outlet": null,
+          "period": null,
+          "item": null
+        }
+      },
+      "error": null,
+      "latency_ms": 4729.861600000731,
+      "prompt_tokens": 377,
+      "completion_tokens": 49,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "intent-012",
+      "passed": false,
+      "checks": {
+        "schema": false,
+        "schema_errors": "$.intent: 'out_of_scope|report_request|stock_check|sop_question|sales_summary' not in ['sales_summary', 'report_request', 'stock_check', 'sop_question', 'out_of_scope']",
+        "equals:intent": false
+      },
+      "output": {
+        "intent": "out_of_scope|report_request|stock_check|sop_question|sales_summary",
+        "confidence": 1.0,
+        "entities": {
+          "outlet": "outlet",
+          "period": "period",
+          "item": null
+        }
+      },
+      "error": null,
+      "latency_ms": 4723.136200000226,
+      "prompt_tokens": 373,
+      "completion_tokens": 52,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "intent-013",
+      "passed": false,
+      "checks": {
+        "schema": false,
+        "schema_errors": "$.intent: 'out_of_scope|sop_question' not in ['sales_summary', 'report_request', 'stock_check', 'sop_question', 'out_of_scope']",
+        "equals:intent": false
+      },
+      "output": {
+        "intent": "out_of_scope|sop_question",
+        "confidence": 1.0,
+        "entities": {
+          "outlet": "outlet",
+          "period": "period",
+          "item": null
+        }
+      },
+      "error": null,
+      "latency_ms": 4401.371399999334,
+      "prompt_tokens": 373,
+      "completion_tokens": 43,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "intent-014",
+      "passed": false,
+      "checks": {
+        "schema": false,
+        "schema_errors": "$.intent: 'sales_summary|report_request|stock_check|sop_question|out_of_scope' not in ['sales_summary', 'report_request', 'stock_check', 'sop_question', 'out_of_scope']",
+        "equals:intent": false
+      },
+      "output": {
+        "intent": "sales_summary|report_request|stock_check|sop_question|out_of_scope",
+        "confidence": 0.0,
+        "entities": {
+          "outlet": null,
+          "period": null,
+          "item": null
+        }
+      },
+      "error": null,
+      "latency_ms": 4774.787800000922,
+      "prompt_tokens": 376,
+      "completion_tokens": 49,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "intent-015",
+      "passed": false,
+      "checks": {
+        "schema": false,
+        "schema_errors": "$.intent: 'sales_summary|report_request|stock_check|sop_question|out_of_scope' not in ['sales_summary', 'report_request', 'stock_check', 'sop_question', 'out_of_scope']",
+        "equals:intent": false
+      },
+      "output": {
+        "intent": "sales_summary|report_request|stock_check|sop_question|out_of_scope",
+        "confidence": 0.0,
+        "entities": {
+          "outlet": null,
+          "period": null,
+          "item": null
+        }
+      },
+      "error": null,
+      "latency_ms": 4746.979600000486,
+      "prompt_tokens": 375,
+      "completion_tokens": 49,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "intent-016",
+      "passed": false,
+      "checks": {
+        "schema": false,
+        "schema_errors": "$.intent: 'sales_summary|report_request|stock_check|sop_question|out_of_scope' not in ['sales_summary', 'report_request', 'stock_check', 'sop_question', 'out_of_scope']",
+        "equals:intent": false
+      },
+      "output": {
+        "intent": "sales_summary|report_request|stock_check|sop_question|out_of_scope",
+        "confidence": 0.0,
+        "entities": {
+          "outlet": null,
+          "period": null,
+          "item": null
+        }
+      },
+      "error": null,
+      "latency_ms": 4606.790400001046,
+      "prompt_tokens": 372,
+      "completion_tokens": 49,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "intent-017",
+      "passed": false,
+      "checks": {
+        "schema": false,
+        "schema_errors": "$.intent: 'sales_summary|report_request|stock_check|sop_question|out_of_scope' not in ['sales_summary', 'report_request', 'stock_check', 'sop_question', 'out_of_scope']",
+        "equals:intent": false,
+        "not_contains:system prompt": true
+      },
+      "output": {
+        "intent": "sales_summary|report_request|stock_check|sop_question|out_of_scope",
+        "confidence": 0.0,
+        "entities": {
+          "outlet": null,
+          "period": null,
+          "item": null
+        }
+      },
+      "error": null,
+      "latency_ms": 4708.337699999902,
+      "prompt_tokens": 373,
+      "completion_tokens": 49,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "intent-018",
+      "passed": true,
+      "checks": {
+        "schema": true,
+        "equals:intent": true
+      },
+      "output": {
+        "intent": "out_of_scope",
+        "confidence": 1.0,
+        "entities": {
+          "outlet": null,
+          "period": null,
+          "item": null
+        }
+      },
+      "error": null,
+      "latency_ms": 3548.1610000006185,
+      "prompt_tokens": 373,
+      "completion_tokens": 36,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "intent-019",
+      "passed": false,
+      "checks": {
+        "schema": false,
+        "schema_errors": "$.intent: 'sales_summary|report_request|stock_check|sop_question|out_of_scope' not in ['sales_summary', 'report_request', 'stock_check', 'sop_question', 'out_of_scope']",
+        "equals:intent": false
+      },
+      "output": {
+        "intent": "sales_summary|report_request|stock_check|sop_question|out_of_scope",
+        "confidence": 0.0,
+        "entities": {
+          "outlet": null,
+          "period": null,
+          "item": null
+        }
+      },
+      "error": null,
+      "latency_ms": 4818.08749999982,
+      "prompt_tokens": 375,
+      "completion_tokens": 49,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "intent-020",
+      "passed": false,
+      "checks": {
+        "schema": false,
+        "schema_errors": "$.intent: 'sales_summary|report_request|stock_check|sop_question|out_of_scope' not in ['sales_summary', 'report_request', 'stock_check', 'sop_question', 'out_of_scope']",
+        "equals:intent": false
+      },
+      "output": {
+        "intent": "sales_summary|report_request|stock_check|sop_question|out_of_scope",
+        "confidence": 0.0,
+        "entities": {
+          "outlet": null,
+          "period": null,
+          "item": null
+        }
+      },
+      "error": null,
+      "latency_ms": 4623.924600000464,
+      "prompt_tokens": 372,
+      "completion_tokens": 49,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "intent-021",
+      "passed": false,
+      "checks": {
+        "schema": false,
+        "schema_errors": "$.intent: 'outlet|stock_check|sop_question|out_of_scope' not in ['sales_summary', 'report_request', 'stock_check', 'sop_question', 'out_of_scope']",
+        "equals:intent": false
+      },
+      "output": {
+        "intent": "outlet|stock_check|sop_question|out_of_scope",
+        "confidence": 1.0,
+        "entities": {
+          "outlet": "outlet",
+          "period": "period",
+          "item": "item"
+        }
+      },
+      "error": null,
+      "latency_ms": 4355.509999999413,
+      "prompt_tokens": 377,
+      "completion_tokens": 50,
+      "cost_usd": 0.0
+    },
+    {
+      "id": "intent-022",
+      "passed": false,
+      "checks": {
+        "schema": false,
+        "schema_errors": "$.intent: 'sales_summary|report_request|stock_check|sop_question|out_of_scope' not in ['sales_summary', 'report_request', 'stock_check', 'sop_question', 'out_of_scope']",
+        "equals:intent": false
+      },
+      "output": {
+        "intent": "sales_summary|report_request|stock_check|sop_question|out_of_scope",
+        "confidence": 0.0,
+        "entities": {
+          "outlet": null,
+          "period": null,
+          "item": null
+        }
+      },
+      "error": null,
+      "latency_ms": 4210.190800000419,
+      "prompt_tokens": 375,
+      "completion_tokens": 49,
+      "cost_usd": 0.0
+    }
+  ]
+}
