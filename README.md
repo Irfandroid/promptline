@@ -24,7 +24,7 @@ are synthetic; the evaluation, retrieval, and automation code is real.
   too low, and rejects model citations that were not in the retrieved set.
 - **PII-safe run log.** Questions are masked (email, phone, NIK) before they reach SQLite.
   `/metrics` exposes request counts, intent mix, escalations, latency, and cost.
-- **n8n-ready.** Two importable workflows: a morning sales recap appended to Google Sheets,
+- **n8n-ready.** Two workflow definitions: a morning sales recap appended to Google Sheets,
   and a webhook that answers staff SOP questions.
 
 ## Architecture
