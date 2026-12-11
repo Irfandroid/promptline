@@ -1,0 +1,14 @@
+outlet,date,order_id,item,qty,price,discount,status
+Kelapa Dua,2026-12-10,KD-1001,Martabak Keju Cokelat,2,45000,5000,paid
+Kelapa Dua,2026-12-10,KD-1001,Martabak Telur Daging Sapi,1,55000,0,paid
+Kelapa Dua,2026-12-10,KD-1002,Martabak Nutella,1,50000,0,paid
+Kelapa Dua,2026-12-10,KD-1002,Martabak Keju Special,1,60000,0,paid
+Kelapa Dua,2026-12-10,KD-1003,Martabak Telur Daging Ayam,3,50000,15000,paid
+Kelapa Dua,2026-12-10,KD-1004,Martabak Keju Special,1,60000,0,void
+BSD,2026-12-10,BSD-2001,Martabak Keju Cokelat,1,45000,0,paid
+BSD,2026-12-10,BSD-2001,Martabak Telur Daging Sapi,2,55000,0,paid
+BSD,2026-12-10,BSD-2002,Martabak Nutella,2,50000,10000,paid
+BSD,2026-12-10,BSD-2003,Martabak Keju Special,1,60000,0,paid
+BSD,2026-12-10,BSD-2004,Martabak Telur Daging Ayam,2,50000,0,paid
+Kelapa Dua,2026-12-09,KD-0991,Martabak Keju Cokelat,1,45000,0,paid
+BSD,2026-12-09,BSD-1991,Martabak Nutella,1,50000,0,paid

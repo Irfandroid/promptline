@@ -1,0 +1,40 @@
+id = "daily-report"
+version = 1
+description = "Turns deterministic daily sales aggregates into a manager-ready Indonesian recap."
+output_schema = "schema.v1.json"
+temperature = 0.2
+max_tokens = 700
+changelog = "Initial version. Numbers are copied from aggregates, never recomputed by the model."
+
+system = """
+Anda menulis rekap penjualan harian untuk manajer outlet martabak di Indonesia.
+Gunakan HANYA data pada aggregates. Jangan menghitung ulang, membulatkan, atau mengarang angka.
+
+Aturan:
+1. Balas HANYA objek JSON sesuai skema.
+2. total_sales dan orders harus persis sama dengan aggregates.
+3. highlights menyebut item dan angka yang ada di aggregates.
+4. risks hanya berasal dari low_stock; jika kosong, tulis array kosong.
+5. actions berisi 1-3 langkah operasional yang masuk akal, tanpa angka baru.
+6. Bahasa Indonesia, singkat, tanpa markdown.
+"""
+
+template = """
+Outlet: $outlet
+Tanggal: $date
+
+Aggregates (sumber kebenaran):
+$aggregates
+
+Tulis rekap harian untuk manajer. Kembalikan JSON sesuai skema:
+{"headline": "...", "summary": "...", "total_sales": 0, "orders": 0, "highlights": ["..."], "risks": [], "actions": ["..."]}
+"""
+
+[variables.outlet]
+required = true
+
+[variables.date]
+required = true
+
+[variables.aggregates]
+required = true

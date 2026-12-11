@@ -1,0 +1,65 @@
+{
+  "_default": {
+    "answer": "Kutipan SOP tidak cukup spesifik untuk pertanyaan ini. Mohon diteruskan ke supervisor outlet.",
+    "citations": [],
+    "confidence": 0.3,
+    "escalate": true,
+    "reason": "Kutipan yang tersedia tidak memuat aturan yang ditanyakan."
+  },
+  "sop-001": {
+    "answer": "Kasir hanya boleh memproses refund maksimal Rp150.000 per pesanan. Refund Rp200.000 wajib disetujui supervisor atau manajer outlet sebelum dana dikembalikan.",
+    "citations": ["SOP-REF-01#batas-refund-kasir"],
+    "confidence": 0.97,
+    "escalate": false,
+    "reason": "Batas nominal dan penyetuju tercantum eksplisit di kutipan."
+  },
+  "sop-002": {
+    "answer": "Tidak. Promo GoFood dan GrabFood hanya berlaku di platform tersebut dan tidak dapat digabung dengan diskon outlet, voucher internal, atau potongan harga manual.",
+    "citations": ["SOP-PROMO-01#promo-platform"],
+    "confidence": 0.96,
+    "escalate": false,
+    "reason": "Kutipan promo platform menyebut larangan penggabungan secara eksplisit."
+  },
+  "sop-003": {
+    "answer": "Martabak matang disimpan maksimal 4 jam pada suhu ruang. Adonan disimpan maksimal 24 jam di chiller, dan topping yang sudah dibuka dipakai maksimal 2 hari.",
+    "citations": ["SOP-HYG-01#masa-simpan"],
+    "confidence": 0.95,
+    "escalate": false,
+    "reason": "Masa simpan tercantum langsung di kutipan higienitas."
+  },
+  "sop-004": {
+    "answer": "Tidak boleh. Nomor telepon, alamat, dan riwayat pesanan pelanggan tidak boleh dibagikan ke vendor, agensi, atau pihak ketiga tanpa persetujuan pelanggan. Permintaan dari pihak luar diteruskan ke manajer dan tim legal.",
+    "citations": ["SOP-PRIV-01#larangan-berbagi-data"],
+    "confidence": 0.96,
+    "escalate": false,
+    "reason": "Kutipan privasi melarang pembagian data tanpa persetujuan."
+  },
+  "sop-005": {
+    "answer": "Pesanan catering memerlukan uang muka 50% saat konfirmasi, dengan sisanya paling lambat H-1 sebelum acara.",
+    "citations": ["SOP-DEL-01#pesanan-catering"],
+    "confidence": 0.95,
+    "escalate": false,
+    "reason": "Persentase DP dan tenggat tercantum di kutipan catering."
+  },
+  "sop-006": {
+    "answer": "Komplain sedang dapat diselesaikan dengan penggantian produk atau refund maksimal Rp150.000. Komplain berat harus dieskalasi ke manajer outlet.",
+    "citations": ["SOP-CS-01#kompensasi"],
+    "confidence": 0.94,
+    "escalate": false,
+    "reason": "Batas kompensasi komplain sedang ada di kutipan."
+  },
+  "sop-007": {
+    "answer": "Chiller disetel pada 1–4 derajat Celsius dan suhu dicatat dua kali sehari, pagi dan malam. Jika di luar rentang lebih dari satu jam, bahan dipindahkan dan supervisor diberi tahu.",
+    "citations": ["SOP-HYG-01#suhu-penyimpanan"],
+    "confidence": 0.96,
+    "escalate": false,
+    "reason": "Rentang suhu dan prosedur tercantum di kutipan."
+  },
+  "sop-008": {
+    "answer": "Kas dihitung oleh kasir yang mengakhiri shift dan disaksikan supervisor. Selisih kas di atas Rp10.000 dicatat dan dilaporkan ke manajer pada hari yang sama.",
+    "citations": ["SOP-OPS-01#serah-terima-kas"],
+    "confidence": 0.93,
+    "escalate": false,
+    "reason": "Ambang selisih kas tercantum di kutipan serah terima."
+  }
+}

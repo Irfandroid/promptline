@@ -1,0 +1,11 @@
+outlet,item,on_hand,reorder_level
+Kelapa Dua,Keju Mozzarella,3,5
+Kelapa Dua,Cokelat,8,4
+Kelapa Dua,Tepung,20,10
+Kelapa Dua,Telur,30,12
+Kelapa Dua,Susu,2,6
+BSD,Keju Mozzarella,6,5
+BSD,Cokelat,3,4
+BSD,Tepung,15,10
+BSD,Telur,10,12
+BSD,Susu,8,6

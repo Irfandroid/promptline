@@ -1,0 +1,79 @@
+{
+  "name": "Promptline — SOP question webhook",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "sop-question",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "a1c2e3f4-1111-4222-8333-944455556666",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [-260, 0],
+      "webhookId": "b7d1e2f3-4444-4555-8666-977788889999"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://promptline:8000/v1/ask",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"question\": \"{{ $json.body.question }}\",\n  \"outlet\": \"{{ $json.body.outlet || 'all' }}\"\n}",
+        "options": {
+          "timeout": 60000
+        }
+      },
+      "id": "a1c2e3f4-1111-4222-8333-944455556667",
+      "name": "Promptline /v1/ask",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [0, 0]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify($json) }}",
+        "options": {}
+      },
+      "id": "a1c2e3f4-1111-4222-8333-944455556668",
+      "name": "Respond to webhook",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [260, 0]
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Promptline /v1/ask",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Promptline /v1/ask": {
+      "main": [
+        [
+          {
+            "node": "Respond to webhook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "meta": {
+    "templateCredsSetupCompleted": false
+  }
+}

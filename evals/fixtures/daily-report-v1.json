@@ -1,0 +1,30 @@
+{
+  "_default": {"headline": "Rekap harian outlet", "summary": "Rekap ini tidak memiliki data penjualan yang cocok; layanan akan memakai fallback deterministik.", "total_sales": 0, "orders": 0, "highlights": ["Tidak ada data."], "risks": [], "actions": ["Periksa filter outlet dan tanggal."]},
+  "report-001": {
+    "headline": "Kelapa Dua, 10 Des 2026: Rp385.000 dari 3 pesanan",
+    "summary": "Penjualan bersih Rp385.000 dari 3 pesanan dan 8 item. Rata-rata nilai pesanan Rp128.333 setelah diskon Rp20.000. Satu pesanan void tercatat.",
+    "total_sales": 385000,
+    "orders": 3,
+    "highlights": ["Martabak Telur Daging Ayam memimpin dengan 3 item dan Rp135.000.", "Martabak Keju Cokelat menyumbang Rp85.000 dari 2 item."],
+    "risks": ["Keju Mozzarella tersisa 3, di bawah reorder level 5.", "Susu tersisa 2, di bawah reorder level 6."],
+    "actions": ["Ajukan pembelian keju mozzarella dan susu sebelum pukul 15.00.", "Catat alasan pesanan void KD-1004."]
+  },
+  "report-002": {
+    "headline": "BSD, 10 Des 2026: Rp405.000 dari 4 pesanan",
+    "summary": "Penjualan bersih Rp405.000 dari 4 pesanan dan 8 item. Rata-rata nilai pesanan Rp101.250 setelah diskon Rp10.000. Tidak ada pesanan void.",
+    "total_sales": 405000,
+    "orders": 4,
+    "highlights": ["Martabak Telur Daging Sapi menyumbang Rp110.000.", "Martabak Telur Daging Ayam menyumbang Rp100.000."],
+    "risks": ["Cokelat tersisa 3, di bawah reorder level 4.", "Telur tersisa 10, di bawah reorder level 12."],
+    "actions": ["Reorder cokelat dan telur hari ini.", "Periksa pemakaian telur per shift."]
+  },
+  "report-003": {
+    "headline": "Semua outlet, 10 Des 2026: Rp790.000 dari 7 pesanan",
+    "summary": "Total penjualan bersih Rp790.000 dari 7 pesanan dan 16 item. Diskon tercatat Rp30.000 dan satu pesanan void.",
+    "total_sales": 790000,
+    "orders": 7,
+    "highlights": ["Martabak Telur Daging Ayam menjadi item teratas dengan 5 item dan Rp235.000.", "BSD menyumbang Rp405.000 dan Kelapa Dua Rp385.000."],
+    "risks": ["Keju Mozzarella Kelapa Dua dan cokelat BSD berada di bawah reorder level."],
+    "actions": ["Gabungkan permintaan pembelian kedua outlet.", "Tinjau pesanan void mingguan."]
+  }
+}

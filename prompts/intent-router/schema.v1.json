@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "required": ["intent", "reason"],
+  "additionalProperties": false,
+  "properties": {
+    "intent": {
+      "type": "string",
+      "enum": ["sales_summary", "report_request", "stock_check", "sop_question", "out_of_scope"]
+    },
+    "reason": { "type": "string", "minLength": 3 }
+  }
+}

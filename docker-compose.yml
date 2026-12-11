@@ -1,0 +1,31 @@
+services:
+  promptline:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      PROMPTLINE_PROVIDER: ${PROMPTLINE_PROVIDER:-fixture}
+      OLLAMA_BASE_URL: http://host.docker.internal:11434
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen2.5:0.5b}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - promptline_var:/app/var
+
+  n8n:
+    image: n8nio/n8n:latest
+    ports:
+      - "5678:5678"
+    environment:
+      N8N_SECURE_COOKIE: "false"
+      GENERIC_TIMEZONE: Asia/Jakarta
+      TZ: Asia/Jakarta
+    volumes:
+      - n8n_data:/home/node/.n8n
+      - ./workflows:/workflows:ro
+    depends_on:
+      - promptline
+
+volumes:
+  promptline_var:
+  n8n_data:

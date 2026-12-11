@@ -1,0 +1,149 @@
+{
+  "name": "Promptline — outlet daily report",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "daysInterval": 1,
+              "triggerAtHour": 7,
+              "triggerAtMinute": 30
+            }
+          ]
+        }
+      },
+      "id": "8f8b0a1e-1a1f-4b0a-9d1e-1f0a6f2f6a01",
+      "name": "Every morning 07:30",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [-260, 0]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "outlet",
+              "name": "outlet",
+              "value": "Kelapa Dua",
+              "type": "string"
+            },
+            {
+              "id": "date",
+              "name": "date",
+              "value": "={{ $now.minus({ days: 1 }).toFormat('yyyy-MM-dd') }}",
+              "type": "string"
+            },
+            {
+              "id": "question",
+              "name": "question",
+              "value": "=Rekap penjualan outlet {{ $json.outlet }} tanggal {{ $json.date }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "8f8b0a1e-1a1f-4b0a-9d1e-1f0a6f2f6a02",
+      "name": "Build request",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [-40, 0]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://promptline:8000/v1/ask",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"question\": \"{{ $json.question }}\",\n  \"outlet\": \"{{ $json.outlet }}\",\n  \"date\": \"{{ $json.date }}\"\n}",
+        "options": {
+          "timeout": 60000
+        }
+      },
+      "id": "8f8b0a1e-1a1f-4b0a-9d1e-1f0a6f2f6a03",
+      "name": "Promptline /v1/ask",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [200, 0]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "YOUR_GOOGLE_SHEET_ID",
+          "mode": "id"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "Daily Reports",
+          "mode": "name"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Tanggal": "={{ $('Build request').item.json.date }}",
+            "Outlet": "={{ $('Build request').item.json.outlet }}",
+            "Total": "={{ $json.answer.total_sales }}",
+            "Pesanan": "={{ $json.answer.orders }}",
+            "Ringkasan": "={{ $json.answer.summary }}",
+            "Escalate": "={{ $json.escalate }}"
+          },
+          "matchingColumns": [],
+          "schema": []
+        },
+        "options": {}
+      },
+      "id": "8f8b0a1e-1a1f-4b0a-9d1e-1f0a6f2f6a04",
+      "name": "Append to Google Sheets",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [460, 0]
+    }
+  ],
+  "connections": {
+    "Every morning 07:30": {
+      "main": [
+        [
+          {
+            "node": "Build request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build request": {
+      "main": [
+        [
+          {
+            "node": "Promptline /v1/ask",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Promptline /v1/ask": {
+      "main": [
+        [
+          {
+            "node": "Append to Google Sheets",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "meta": {
+    "templateCredsSetupCompleted": false
+  }
+}
